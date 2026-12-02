@@ -6,6 +6,7 @@
       "name": "@sudobility/tapayoka_lib",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
+        "@sudobility/routing": "^0.0.4",
         "@sudobility/tapayoka_client": "^0.0.81",
         "@sudobility/tapayoka_types": "^0.0.72",
         "@sudobility/types": "^1.11.2",
@@ -23,6 +24,7 @@
         "zustand": "~5.0.16",
       },
       "peerDependencies": {
+        "@sudobility/routing": "^0.0.4",
         "@sudobility/tapayoka_client": "^0.0.81",
         "@sudobility/tapayoka_types": "^0.0.72",
         "@sudobility/types": "^1.11.2",
@@ -108,6 +110,8 @@
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.0.1", "", {}, "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw=="],
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
+
+    "@sudobility/routing": ["@sudobility/routing@0.0.4", "https://npm.pkg.github.com/download/@sudobility/routing/0.0.4/44ce5b4f9510514855b4fe8d60192057213225b5", { "peerDependencies": { "react": ">=18" } }, "sha512-oFOYEZYZrQlVqKBVtuYbotpWbdWJtC6xeawxOMzLHh0Qq4gMu/QW8CeOQwKb1tnXW8ZH4Riy5dN9UyrnDfGL/w=="],
 
     "@sudobility/tapayoka_client": ["@sudobility/tapayoka_client@0.0.81", "https://npm.pkg.github.com/download/@sudobility/tapayoka_client/0.0.81/16e8918febd4f1c5edf05c8b286d67862fd43734", { "peerDependencies": { "@sudobility/tapayoka_types": "^0.0.72", "@sudobility/types": "^1.11.2", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-l7GF5P42PAIhjD/tyhsN/74ocjrl4vo/IRRPgZxK2SO/y+8vQhR4tlJBrS9f6nYwGHsgLbZBTu1aoMCPBTEq7w=="],
 
