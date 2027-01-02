@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/tapayoka_lib",
-  "version": "0.0.89",
+  "version": "0.0.91",
   "description": "Business logic library with Zustand stores for Tapayoka",
   "type": "module",
   "main": "dist/index.js",
@@ -8,10 +8,12 @@
   "exports": {
     ".": {
       "import": "./dist/index.js",
+      "default": "./dist/index.js",
       "types": "./dist/index.d.ts"
     },
     "./derived": {
       "import": "./dist/business/derived/index.js",
+      "default": "./dist/business/derived/index.js",
       "types": "./dist/business/derived/index.d.ts"
     }
   },
